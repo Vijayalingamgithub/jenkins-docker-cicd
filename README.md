@@ -1,4 +1,9 @@
-Jenkins Docker CI/CD Learning Project
+# Jenkins Docker CI/CD Project
 
-Day 15:
-Learning Jenkins and GitHub integration.
+My first Jenkins CI/CD pipeline project.
+
+Tools:
+- Git
+- GitHub
+- Jenkins
+- Docker
